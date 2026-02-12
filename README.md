@@ -2,7 +2,10 @@
 
 A high-end, responsive image slider inspired by modern e-commerce interfaces like H&M. This project focuses on a clean "less is more" aesthetic while maintaining robust functionality through vanilla JavaScript.
 
+## 🖼️ Preview
+![Project Screenshot](https://github.com/user-attachments/assets/2baa8cac-26d5-45b8-b454-aa7e35671bb4)
 
+---
 
 ## 🎯 Project Overview
 This slider was built as a practice project to master **DOM manipulation** and **CSS transitions**. It features a horizontal slide effect and an intelligent autoplay system that respects user interaction.
@@ -14,12 +17,14 @@ This slider was built as a practice project to master **DOM manipulation** and *
 * **Smooth Slide Effect:** Uses CSS `transform: translateX()` for high-performance hardware-accelerated transitions.
 * **Hardcoded Integration:** Optimized for static site performance with images directly managed in the HTML structure.
 
-## 🛠️ Technical Breakdown
+## ⚡ Performance Optimization
+To maintain the high-fashion aesthetic without slowing down the page, I focused on:
+* **Hardware Acceleration:** Using `transform` instead of `left/margin` to ensure 60fps animations.
+* **Aspect Ratio Consistency:** Ensuring all fashion assets maintain a uniform height to prevent layout shifts.
 
-### CSS Transition Logic
-The sliding effect is achieved by wrapping images in a "track" and shifting its position:
-```css
-.slider-track {
-  display: flex;
-  transition: transform 0.6s ease-in-out;
-}
+## 📂 File Structure
+```text
+├── assets/         # Folder for fashion photography and screenshots
+├── index.html      # Structured with semantic HTML5
+├── style.css       # Custom minimalist styling and animations
+└── script.js       # Logic for navigation and autoplay/hover-pause
