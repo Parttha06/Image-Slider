@@ -1,27 +1,25 @@
-# 🖼️ Image Slider
+# 🏷️ Minimalist Fashion Image Slider
 
-A simple and responsive **Image Slider** built using **HTML, CSS, and JavaScript**.  
-This project demonstrates DOM manipulation, event handling, and smooth UI transitions using vanilla JavaScript.
+A high-end, responsive image slider inspired by modern e-commerce interfaces like H&M. This project focuses on a clean "less is more" aesthetic while maintaining robust functionality through vanilla JavaScript.
 
----
 
-## 🚀 Features
 
-- Next & Previous navigation buttons  
-- Smooth transition effects  
-- Responsive design  
-- Lightweight (No external libraries)  
-- Clean and minimal UI  
+## 🎯 Project Overview
+This slider was built as a practice project to master **DOM manipulation** and **CSS transitions**. It features a horizontal slide effect and an intelligent autoplay system that respects user interaction.
 
----
+## ✨ Key Features
+* **H&M Inspired UI:** Minimalist navigation arrows and a focus on high-quality imagery.
+* **Dual Navigation:** Manual control via arrow buttons and a built-in autoplay feature.
+* **Smart Autoplay:** The slider automatically transitions every 5 seconds but **pauses on hover**, allowing users to focus on a specific product.
+* **Smooth Slide Effect:** Uses CSS `transform: translateX()` for high-performance hardware-accelerated transitions.
+* **Hardcoded Integration:** Optimized for static site performance with images directly managed in the HTML structure.
 
-## 🛠️ Built With
+## 🛠️ Technical Breakdown
 
-- **HTML5** – Structure  
-- **CSS3** – Styling & Animations  
-- **JavaScript (Vanilla JS)** – Functionality  
-
----
-
-## 📂 Project Structure
-
+### CSS Transition Logic
+The sliding effect is achieved by wrapping images in a "track" and shifting its position:
+```css
+.slider-track {
+  display: flex;
+  transition: transform 0.6s ease-in-out;
+}
